@@ -1,0 +1,27 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore dataset images
+dataset/healthy/
+dataset/unhealthy/
+
+# Ignore model files
+*.keras
+
+# Ignore training artifacts
+training_curves.png
+
+# Ignore node_modules in web directory
+web/node_modules/
+
+# Ignore environment files
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE settings
+.vscode/
+.idea/

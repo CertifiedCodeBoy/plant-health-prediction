@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Plant Health Detector</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Plant Health Detector</h1>
+    <p>Upload a leaf photo to classify health status.</p>
+  </header>
+
+  <main>
+    <section class="card upload">
+      <input id="fileInput" type="file" accept="image/*" />
+      <button id="predictBtn" disabled>Predict</button>
+      <div id="dropZone">Drop image here</div>
+      <div id="status" class="status">Waiting for image...</div>
+    </section>
+
+    <section class="card preview" id="previewCard" hidden>
+      <h2>Preview</h2>
+      <img id="preview" alt="preview" />
+    </section>
+
+    <section class="card result" id="resultCard" hidden>
+      <h2>Result</h2>
+      <div id="label" class="label"></div>
+      <div class="prob-box">
+        <div class="prob-bar" id="probBar"></div>
+      </div>
+      <div id="probText" class="prob-text"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>API: POST /predict (multipart/form-data file)</small>
+  </footer>
+
+  <template id="spinnerTpl">
+    <div class="spinner" aria-label="Loading" role="status"></div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

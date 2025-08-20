@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+tensorflow  # or tensorflow-cpu on systems without GPU
+pillow
+numpy
